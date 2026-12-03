@@ -1,0 +1,15 @@
+[PASS] 17 routes; standalone HTML loaded into browser, no desktop horizontal overflow
+[PASS] Posture presets, device rotation invariance, resets, vector laboratory
+[PASS] Architecture animation, masking selector
+[PASS] 14 dataset/metric combinations
+[PASS] Head-to-head comparison; all 90 run points
+[PASS] 24 matrices, two display modes each
+[PASS] All 20 contrasts and chronology switching
+[PASS] Quiz and bonus challenge
+[PASS] PPTX, CSV and PNG downloads; image viewer
+[PASS] All original figures, data tables and PPTX byte-identical
+[PASS] Mobile menu and all 17 routes; no horizontal overflow
+No Chromium page errors or failed resource requests.
+Standalone HTML content tested in Chromium desktop and mobile emulation. Direct local-file navigation blocked by the test environment. No real user study or formal accessibility certification.
+[PASS] Embedded data matched all four original CSV tables numerically.
+[PASS] 24 external confusion matrices independently reproduce archived pooled F1 and accuracy.

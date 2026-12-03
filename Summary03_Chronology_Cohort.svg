@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="692.64pt" height="183.816pt" viewBox="0 0 692.64 183.816" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T17:33:54.456449</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 183.816 
+L 692.64 183.816 
+L 692.64 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 31.608 115.7472 
+L 203.472 115.7472 
+Q 208.494 115.7472 208.494 110.7576 
+L 208.494 42.5664 
+Q 208.494 37.5768 203.472 37.5768 
+L 31.608 37.5768 
+Q 26.586 37.5768 26.586 42.5664 
+L 26.586 110.7576 
+Q 26.586 115.7472 31.608 115.7472 
+z
+" clip-path="url(#pc9372bcff8)" style="fill: #f3f6f8; stroke: #214e75; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 260.388 115.7472 
+L 432.252 115.7472 
+Q 437.274 115.7472 437.274 110.7576 
+L 437.274 42.5664 
+Q 437.274 37.5768 432.252 37.5768 
+L 260.388 37.5768 
+Q 255.366 37.5768 255.366 42.5664 
+L 255.366 110.7576 
+Q 255.366 115.7472 260.388 115.7472 
+z
+" clip-path="url(#pc9372bcff8)" style="fill: #f3f6f8; stroke: #007f75; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 489.168 115.7472 
+L 661.032 115.7472 
+Q 666.054 115.7472 666.054 110.7576 
+L 666.054 42.5664 
+Q 666.054 37.5768 661.032 37.5768 
+L 489.168 37.5768 
+Q 484.146 37.5768 484.146 42.5664 
+L 484.146 110.7576 
+Q 484.146 115.7472 489.168 115.7472 
+z
+" clip-path="url(#pc9372bcff8)" style="fill: #f3f6f8; stroke: #007f75; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 208.821566 76.3848 
+Q 231.931628 76.3848 253.364639 76.3848 
+" clip-path="url(#pc9372bcff8)" style="fill: none; stroke: #687480; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 246.964639 73.1848 
+L 253.364639 76.3848 
+L 246.964639 79.5848 
+z
+" clip-path="url(#pc9372bcff8)" style="fill: #687480; stroke: #687480; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 437.601566 76.3848 
+Q 460.711628 76.3848 482.144639 76.3848 
+" clip-path="url(#pc9372bcff8)" style="fill: none; stroke: #687480; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 475.744639 73.1848 
+L 482.144639 76.3848 
+L 475.744639 79.5848 
+z
+" clip-path="url(#pc9372bcff8)" style="fill: #687480; stroke: #687480; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #214e75" x="117.54" y="69.574463" transform="rotate(-0 117.54 69.574463)">720 windows</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17232f" x="117.54" y="94.666113" transform="rotate(-0 117.54 94.666113)">16 people · full cohort</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #007f75" x="346.32" y="69.574463" transform="rotate(-0 346.32 69.574463)">624 windows</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17232f" x="346.32" y="94.666113" transform="rotate(-0 346.32 94.666113)">After reference completion</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #007f75" x="575.1" y="69.574463" transform="rotate(-0 575.1 69.574463)">579 windows</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17232f" x="575.1" y="94.666113" transform="rotate(-0 575.1 94.666113)">13 people · all 3 classes</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #d99127" x="231.93" y="130.716" transform="rotate(-0 231.93 130.716)">−96 early</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #d99127" x="460.71" y="130.716" transform="rotate(-0 460.71 130.716)">−45 further</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #687480" x="346.32" y="160.0992" transform="rotate(-0 346.32 160.0992)">Changes both timing and cohort composition; not an isolated effect of calibration.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc9372bcff8">
+   <rect x="11.52" y="11.52" width="669.6" height="160.776"/>
+  </clipPath>
+ </defs>
+</svg>
